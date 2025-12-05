@@ -33,7 +33,7 @@ export default function Register(props) {
         // console.log(formRegister);
     
         try {
-            const response = await fetch('http://localhost:5000/user/', {
+            const response = await fetch('http://98.90.133.183:5000/user/', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',

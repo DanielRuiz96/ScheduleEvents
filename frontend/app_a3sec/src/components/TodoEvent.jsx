@@ -25,7 +25,7 @@ function TodoEvent({setPage}) {
 
     const fetchEvents = async () => {
         try {
-          const response = await fetch(`http://localhost:5000/event/${userId}/`);
+          const response = await fetch(`http://98.90.133.183:5000/event/${userId}/`);
           if (response.ok) {
             const events = await response.json();
             setAllEvents(events);
@@ -49,7 +49,7 @@ function TodoEvent({setPage}) {
     const handleAddEvent = async(newEvent) => {
 
         try{
-            const response = await fetch(`http://localhost:5000/event/`,{
+            const response = await fetch(`http://98.90.133.183:5000/event/`,{
                 method: "POST",
                 headers:{
                     "Content-Type":"application/json",
@@ -78,7 +78,7 @@ function TodoEvent({setPage}) {
 
         try{
 
-            const response = await fetch(`http://localhost:5000/event/`,{
+            const response = await fetch(`http://98.90.133.183:5000/event/`,{
                 method:"DELETE",
                 body: JSON.stringify(dataToDelete), 
                 headers: {
@@ -100,7 +100,7 @@ function TodoEvent({setPage}) {
 
     const handleEditEvent = async(editedEvent) => {
         try {
-            const response = await fetch(`http://localhost:5000/event/`,{
+            const response = await fetch(`http://98.90.133.183:5000/event/`,{
                 method:"PUT",
                 headers:{
                     "Content-Type":"application/json",

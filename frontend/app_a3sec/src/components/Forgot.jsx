@@ -29,7 +29,7 @@ export default function Forgot(props){
         event.preventDefault()
         //console.log(formForgot);
         try {
-            const response = await fetch('http://localhost:5000/user/', {
+            const response = await fetch('http://98.90.133.183:5000/user/', {
                 method: 'PUT',
                 headers: {
                     'Content-Type': 'application/json'
